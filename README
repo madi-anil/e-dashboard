@@ -1,0 +1,16 @@
+# Employee Dashboard  (postoffice)
+
+Single Page Application built using Vanilla JavaScript.
+
+Features:
+- Multiple Views
+- History API Routing
+- State Management
+- API Integration
+- Lazy Loaded Modules
+
+Technologies:
+- HTML
+- CSS
+- JavaScript
+
